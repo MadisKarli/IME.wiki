@@ -7,3 +7,5 @@
 [[4. etapp|4.etapp]]
 
 [[5. etapp|5. etapp]]
+
+[[7. etapp|7. etapp]]
